@@ -67,6 +67,7 @@
 - [tailwindcss](#tailwindcss)
 - [telegram](#telegram)
 - [terminal](#terminal)
+- [vibe-coding](#vibe-coding)
 - [vim](#vim)
 - [windows](#windows)
 
@@ -455,6 +456,10 @@
 
 - [maaslalani/slides](https://github.com/maaslalani/slides) - Terminal based presentation tool
 - [chubin/wttr.in](https://github.com/chubin/wttr.in) - :partly_sunny: The right way to check the weather
+
+## vibe-coding 
+
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone
 
 ## vim 
 
